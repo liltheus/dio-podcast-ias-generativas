@@ -20,7 +20,7 @@ Foram escolhidos dois modelos de voz feminina brasileira distintos da biblioteca
 
 (Em português: Scarlet (cabelos vermelhos longos, roupa tática preta com detalhes vermelhos — mistura de Viúva Negra com Xanier) e Wang Zijin como apresentadoras de podcast em estilo anime, com fones de ouvido em um estúdio escuro iluminado por neon, balões de fala carmesim e verde-azulados e nós brilhantes conectados entre eles, sem texto. Wang Zijin veste uma camiseta amarela do Bob Esponja.)
 
-Resultado em [`capa.webp`](capa.webp).
+Resultado em [`capa-scarlet.webp`](capa-scarlet.webp).
 
 ## 4. Instruções de produção e montagem
 

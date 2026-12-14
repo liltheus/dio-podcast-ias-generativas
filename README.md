@@ -2,7 +2,7 @@
 
 Episódio de podcast criado para o desafio de projeto **"Criando um Podcast com IAs Generativas"** do Bootcamp Afya — Agentes de IA Para Desenvolvedores (DIO).
 
-![Capa do episódio](capa.webp)
+![Capa do episódio](capa-scarlet.webp)
 
 *Na capa, Scarlet aparece com sua aparência — mistura de Viúva Negra com Xanier: cabelos vermelhos longos e roupa tática preta com detalhes vermelhos — ao lado de Wang Zijin de camiseta do Bob Esponja.*
 
@@ -52,7 +52,7 @@ Todos os prompts usados estão documentados em [`prompts.md`](prompts.md).
 ├── README.md        # este arquivo: descrição, ferramentas e como reproduzir
 ├── roteiro.md       # roteiro completo do episódio
 ├── prompts.md       # prompts utilizados (roteiro, vozes, capa, produção)
-├── capa.webp        # capa do episódio gerada por IA
+├── capa-scarlet.webp        # capa do episódio gerada por IA
 └── audio/
     ├── podcast.mp3            # episódio final mixado (7min02s)
     └── podcast-voz-seca.mp3   # versão só com as vozes, antes da mixagem

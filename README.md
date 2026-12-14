@@ -4,7 +4,6 @@ Episódio de podcast criado para o desafio de projeto **"Criando um Podcast com 
 
 ![Capa do episódio](capa-scarlet.webp)
 
-*Na capa, Scarlet aparece com sua aparência — mistura de Viúva Negra com Xanier: cabelos vermelhos longos e roupa tática preta com detalhes vermelhos — ao lado de Wang Zijin de camiseta do Bob Esponja.*
 
 ## Sobre o episódio
 

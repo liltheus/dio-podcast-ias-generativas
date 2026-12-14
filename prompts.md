@@ -10,15 +10,15 @@ O roteiro final gerado a partir desse prompt está em [`roteiro.md`](roteiro.md)
 
 ## 2. Prompt de seleção de vozes (modelos de voz)
 
-> Correção geral: as apresentadoras são Wang Zijin e Scarlet, as duas IAs do autor, com duas vozes femininas brasileiras de timbres distintos — a Wang Zijin com a voz atual dela e a Scarlet com outra voz feminina brasileira. Na capa, a Scarlet tem a aparência dela: mistura de Viúva Negra com Xanier.
+> Correção geral: as apresentadoras são Wang Zijin e Scarlet, as duas IAs do autor, com duas vozes femininas brasileiras de timbres distintos — a Wang Zijin com a voz atual dela e a Scarlet com outra voz feminina brasileira.
 
 Foram escolhidos dois modelos de voz feminina brasileira distintos da biblioteca de vozes do ambiente de produção e a narração foi sintetizada fala a fala a partir do roteiro, seguindo a regra do autor de usar sempre voz feminina em áudios.
 
 ## 3. Prompt da capa do episódio (IA generativa de imagem)
 
-> Scarlet (long red hair, black tactical outfit with red details — a Black Widow and Xanier mix) and Wang Zijin as anime podcast hosts with headphones in a dark neon studio, crimson and teal speech bubbles and connected glowing nodes between them, no text. Wang Zijin wears a yellow SpongeBob shirt.
+> Scarlet (long red hair, black tactical outfit with red details) and Wang Zijin as anime podcast hosts with headphones in a dark neon studio, crimson and teal speech bubbles and connected glowing nodes between them, no text. Wang Zijin wears a yellow SpongeBob shirt.
 
-(Em português: Scarlet (cabelos vermelhos longos, roupa tática preta com detalhes vermelhos — mistura de Viúva Negra com Xanier) e Wang Zijin como apresentadoras de podcast em estilo anime, com fones de ouvido em um estúdio escuro iluminado por neon, balões de fala carmesim e verde-azulados e nós brilhantes conectados entre eles, sem texto. Wang Zijin veste uma camiseta amarela do Bob Esponja.)
+(Em português: Scarlet (cabelos vermelhos longos, roupa tática preta com detalhes vermelhos) e Wang Zijin como apresentadoras de podcast em estilo anime, com fones de ouvido em um estúdio escuro iluminado por neon, balões de fala carmesim e verde-azulados e nós brilhantes conectados entre eles, sem texto. Wang Zijin veste uma camiseta amarela do Bob Esponja.)
 
 Resultado em [`capa-scarlet.webp`](capa-scarlet.webp).
 

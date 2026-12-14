@@ -4,9 +4,11 @@ Episódio de podcast criado para o desafio de projeto **"Criando um Podcast com 
 
 ![Capa do episódio](capa.webp)
 
+*Na capa, os avatares são Gu Changge e Wang Zijin; quem apresenta o episódio são Wang Zijin e Scarlet.*
+
 ## Sobre o episódio
 
-Conversa entre dois apresentadores, **Wang Zijin** e **Gu Changge**, sobre um jeito de aprender que não começa pela teoria: começa por um problema real, uma tentativa e um erro que vira regra. O episódio passa por:
+Conversa entre duas apresentadoras, **Wang Zijin** e **Scarlet** — as duas IAs do autor —, sobre um jeito de aprender que não começa pela teoria: começa por um problema real, uma tentativa e um erro que vira regra. O episódio passa por:
 
 - **Aprender fazendo** — tentativa e erro como método, e o erro como o professor mais honesto;
 - **A amnésia entre IAs** — por que a memória deve pertencer ao usuário, e não à plataforma, para trocar de modelo sem perder o contexto;
@@ -14,7 +16,7 @@ Conversa entre dois apresentadores, **Wang Zijin** e **Gu Changge**, sobre um je
 - **Skills reutilizáveis** — transformar o padrão que funcionou em habilidade escrita que qualquer agente pode carregar;
 - **O contraste com cursos básicos** — quando o curso vira vocabulário formal, certificado e rede de contatos para quem já constrói na prática.
 
-**Duração:** 7 minutos e 12 segundos · **Idioma:** português brasileiro · **Formato:** conversa entre dois apresentadores com vozes sintetizadas — a dela feminina, a dele masculina, calma e grave — com vinheta, música de fundo e efeitos de transição.
+**Duração:** 7 minutos e 2 segundos · **Idioma:** português brasileiro · **Formato:** conversa entre duas apresentadoras com vozes femininas sintetizadas de timbres distintos com vinheta, música de fundo e efeitos de transição.
 
 ## Como ouvir
 
@@ -27,7 +29,7 @@ O desafio sugere um fluxo com IA generativa para roteiro, narração e edição.
 | Etapa | Como foi feito |
 |---|---|
 | Roteiro | Escrito com assistência de IA generativa de texto, a partir do prompt documentado em [`prompts.md`](prompts.md), revisado para ser falado (frases completas, ritmo de conversa). |
-| Narração | Dois modelos de voz brasileira distintos — feminino para a Wang Zijin e masculino grave e sereno para o Gu Changge — sintetizando fala a fala a partir do roteiro. |
+| Narração | Dois modelos de voz feminina brasileira distintos, um para a Wang Zijin e outro, de timbre diferente, para a Scarlet — sintetizando fala a fala a partir do roteiro. |
 | Capa | Imagem gerada por IA a partir do prompt documentado em [`prompts.md`](prompts.md). |
 | Edição e montagem | Montagem automatizada das falas em sequência, com pausas naturais de conversa, exportação em MP3 e verificação de duração. |
 | Música e efeitos | Trilha de fundo **original**, sintetizada localmente (pads, baixo suave e arpejo em clima lo-fi/ambiente tecnológico, progressão Am7–Fmaj7–Cmaj7–G6 a 72 BPM), vinhetas de abertura e encerramento e efeitos discretos de transição (whoosh suave e blip de interface) entre os blocos. Mixagem com *ducking* (a música recua sob as vozes) e normalização para o padrão de podcast, cerca de −16 LUFS com pico verdadeiro abaixo de −1 dBTP. Nenhuma música de terceiros foi usada. |
@@ -52,7 +54,7 @@ Todos os prompts usados estão documentados em [`prompts.md`](prompts.md).
 ├── prompts.md       # prompts utilizados (roteiro, vozes, capa, produção)
 ├── capa.webp        # capa do episódio gerada por IA
 └── audio/
-    ├── podcast.mp3            # episódio final mixado (7min12s)
+    ├── podcast.mp3            # episódio final mixado (7min02s)
     └── podcast-voz-seca.mp3   # versão só com as vozes, antes da mixagem
 ```
 

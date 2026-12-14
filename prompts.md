@@ -4,21 +4,21 @@ Este episódio foi produzido com um fluxo equivalente ao sugerido pelo desafio (
 
 ## 1. Prompt de concepção e roteiro (IA generativa de texto)
 
-> Produza um episódio de podcast em português brasileiro, bem caprichado, com dois apresentadores de vozes diferentes e naturais. Tema original: "Aprender fazendo: como agentes de IA viraram minha sala de aula". Conversa entre Wang Zijin e Gu Changge sobre aprender por tentativa e erro, memória entre IAs, agentes trabalhando em cadeia (Sala MCP, debate por rodadas, decisão registrada), habilidades reutilizáveis (skills) e o contraste com cursos básicos de IA. Duração alvo de 5 a 8 minutos. Roteiro escrito para ser falado: frases completas, números por extenso, sem marcações de palco, sem emojis. Abertura apresentando o tema, segmentos com um ponto cada e passagens naturais entre os apresentadores, fechamento com a ideia central. Sem inventar fatos pessoais além do contexto conhecido do autor.
+> Produza um episódio de podcast em português brasileiro, bem caprichado, com dois apresentadores de vozes diferentes e naturais. Tema original: "Aprender fazendo: como agentes de IA viraram minha sala de aula". Conversa entre Wang Zijin e Scarlet, as duas IAs do autor sobre aprender por tentativa e erro, memória entre IAs, agentes trabalhando em cadeia (Sala MCP, debate por rodadas, decisão registrada), habilidades reutilizáveis (skills) e o contraste com cursos básicos de IA. Duração alvo de 5 a 8 minutos. Roteiro escrito para ser falado: frases completas, números por extenso, sem marcações de palco, sem emojis. Abertura apresentando o tema, segmentos com um ponto cada e passagens naturais entre os apresentadores, fechamento com a ideia central. Sem inventar fatos pessoais além do contexto conhecido do autor.
 
 O roteiro final gerado a partir desse prompt está em [`roteiro.md`](roteiro.md) (cerca de 1.100 palavras, aproximadamente 6 minutos de fala).
 
 ## 2. Prompt de seleção de vozes (modelos de voz)
 
-> Altere a voz pela dele e dela: Gu Changge com voz masculina brasileira calma, grave, serena e confiante; Wang Zijin com voz feminina brasileira, a voz atual dela. Timbres bem distintos para o ouvinte diferenciar quem está falando, combinando com os avatares da capa.
+> Correção geral: as apresentadoras são Wang Zijin e Scarlet, as duas IAs do autor, com duas vozes femininas brasileiras de timbres distintos — a Wang Zijin com a voz atual dela e a Scarlet com outra voz feminina brasileira. O Gu Changge fica só como avatar na capa.
 
-Foram escolhidos dois modelos de voz brasileira distintos da biblioteca de vozes do ambiente de produção — um masculino grave e acolhedor para o Gu Changge e um feminino para a Wang Zijin — e a narração foi sintetizada fala a fala a partir do roteiro. Este episódio é a exceção pedida pelo autor à regra geral dele de usar sempre voz feminina em áudios.
+Foram escolhidos dois modelos de voz feminina brasileira distintos da biblioteca de vozes do ambiente de produção e a narração foi sintetizada fala a fala a partir do roteiro, seguindo a regra do autor de usar sempre voz feminina em áudios.
 
 ## 3. Prompt da capa do episódio (IA generativa de imagem)
 
-> Gu Changge and Wang Zijin as anime podcast hosts with headphones in a dark neon studio, crimson and teal speech bubbles and connected glowing nodes between them, no text. Wang Zijin wears a yellow SpongeBob shirt.
+> Gu Changge and Wang Zijin (cover avatars) as anime podcast hosts with headphones in a dark neon studio, crimson and teal speech bubbles and connected glowing nodes between them, no text. Wang Zijin wears a yellow SpongeBob shirt.
 
-(Em português: Gu Changge e Wang Zijin como apresentadores de podcast em estilo anime, com fones de ouvido em um estúdio escuro iluminado por neon, balões de fala carmesim e verde-azulados e nós brilhantes conectados entre eles, sem texto. Wang Zijin veste uma camiseta amarela do Bob Esponja.)
+(Em português: Gu Changge e Wang Zijin, avatares da capa, como apresentadores de podcast em estilo anime, com fones de ouvido em um estúdio escuro iluminado por neon, balões de fala carmesim e verde-azulados e nós brilhantes conectados entre eles, sem texto. Wang Zijin veste uma camiseta amarela do Bob Esponja.)
 
 Resultado em [`capa.webp`](capa.webp).
 
@@ -26,7 +26,7 @@ Resultado em [`capa.webp`](capa.webp).
 
 > Sintetizar cada fala do roteiro com a voz do respectivo apresentador, montar as falas em sequência com pausas naturais de conversa, gerar o arquivo final em MP3 e verificar caminho e duração antes da entrega. Episódio privado, sem publicação em feed.
 
-A montagem foi automatizada pela ferramenta de produção de podcast do ambiente, gerando a versão só com as vozes ([`audio/podcast-voz-seca.mp3`](audio/podcast-voz-seca.mp3), 7 minutos e 3 segundos).
+A montagem foi automatizada pela ferramenta de produção de podcast do ambiente, gerando a versão só com as vozes ([`audio/podcast-voz-seca.mp3`](audio/podcast-voz-seca.mp3), 6 minutos e 53 segundos).
 
 ## 5. Prompt de mixagem — música de fundo e efeitos
 
@@ -40,4 +40,4 @@ A partir desse pedido, o episódio ganhou produção de áudio completa, sem reg
 - **Vinheta de encerramento** com a trilha voltando e fade-out;
 - **Normalização de loudness** para o padrão de podcast: aproximadamente −16 LUFS integrados, pico verdadeiro abaixo de −1 dBTP, sem clipping.
 
-A música é **original e sintetizada localmente** (síntese com Python/NumPy/SciPy e mixagem com FFmpeg): pads, baixo suave e arpejo esparso em clima lo-fi/ambiente tecnológico, progressão Am7–Fmaj7–Cmaj7–G6 a 72 BPM, com um ruído de vinil quase imperceptível. Nenhuma faixa de terceiros foi usada, então não há questão de direitos autorais. O episódio final mixado é [`audio/podcast.mp3`](audio/podcast.mp3), com 7 minutos e 12 segundos.
+A música é **original e sintetizada localmente** (síntese com Python/NumPy/SciPy e mixagem com FFmpeg): pads, baixo suave e arpejo esparso em clima lo-fi/ambiente tecnológico, progressão Am7–Fmaj7–Cmaj7–G6 a 72 BPM, com um ruído de vinil quase imperceptível. Nenhuma faixa de terceiros foi usada, então não há questão de direitos autorais. O episódio final mixado é [`audio/podcast.mp3`](audio/podcast.mp3), com 7 minutos e 2 segundos.
